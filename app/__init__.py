@@ -1,0 +1,1 @@
+"""Agentic PDF Research Assistant."""
